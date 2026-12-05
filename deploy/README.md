@@ -15,13 +15,11 @@ one or more nodes. It makes a couple of key assumptions:
 
 1. Make sure python/pip are installed
 2. `cd deploy/` within project
-3. Setup a python environment for ansible in the deploy dir: `python -m venv .venv`
-4. Enter the environment: `source .venv/bin/activate`
-5. If you want to exit that environment, just run `deactivate`
-6. Install Ansible
-    1. `pip install ansible`
-    2. `pip install passlib`
-    3. to upgrade: `pip install --upgrade ansible`
+3. Run `./prepare-control-env.sh` - it creates the python environment for ansible in `.venv` and installs
+   `ansible`, `ansible-dev-tools` and `passlib` into it
+4. `./deploy.sh` activates that environment itself.  To run ansible by hand, enter it with
+   `source .venv/bin/activate` (and leave with `deactivate`)
+5. To upgrade ansible, rerun `./prepare-control-env.sh`
 
 ## Managed Node Setup
 
