@@ -13,13 +13,13 @@
     "devDependencies": {
         "@solidjs/vite-plugin": "^3.0.1",
         "@tailwindcss/vite": "^4.3.5",
-        "daisyui": "^5.8.2",
+        "daisyui": "^5.8.3",
         "typescript": "^7.0.2",
-        "vite": "^8.3.8"
+        "vite": "^8.4.2"
     },
     "dependencies": {
-        "@solidjs/web": "^2.0.3",
-        "solid-js": "^2.0.3",
+        "@solidjs/web": "^2.0.5",
+        "solid-js": "^2.0.5",
         "tailwindcss": "^4.3.5"
     }
 }
